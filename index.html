@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Giảng Tương Tác: Chiến Lược PET Listening</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section .script {
+            background-color: #e2e8f0;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+        .option-label {
+            display: block;
+            background-color: #edf2f7;
+            padding: 0.8rem 1.25rem;
+            margin-bottom: 0.75rem;
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            font-size: 1rem;
+            color: #4a5568;
+            border: 1px solid #e2e8f0;
+        }
+        .option-label:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-2px);
+        }
+        .option-input:checked + .option-label {
+            background-color: #63b3ed;
+            color: white;
+            border-color: #4299e1;
+            box-shadow: 0 4px 6px rgba(66, 153, 225, 0.3);
+        }
+        .option-input {
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .quiz-check-button {
+            background-color: #dc2626;
+            color: white;
+        }
+        .quiz-check-button:hover:enabled {
+            background-color: #b91c1c;
+        }
+        .lesson-nav-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .lesson-nav-button:hover:enabled {
+            background-color: #38a169;
+        }
+        .feedback-message {
+            margin-top: 1rem;
+            padding: 0.8rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            text-align: center;
+            font-size: 1rem;
+        }
+        .feedback-correct {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .feedback-incorrect {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Bài Giảng Tương Tác: Chiến Lược PET Listening</h1>
+
+        <div id="lesson-slides">
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Giới thiệu chung</h2>
+                <p class="slide-content">Chào mừng bạn đến với bài giảng về chiến lược làm bài thi **PET Listening**. Phần thi này có tổng cộng 4 phần, và chúng ta sẽ cùng nhau tìm hiểu cách để làm tốt từng phần.</p>
+                <p class="slide-content">Mục tiêu của bài giảng này là giúp bạn nhận biết các lỗi thường gặp, các bẫy từ khóa và nâng cao khả năng nghe của mình.</p>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Cấu trúc PET Listening</h2>
+                <p class="slide-content">PET Listening bao gồm 4 phần (Part 1, 2, 3, 4) với tổng cộng **25 câu hỏi**. Mỗi phần sẽ có dạng bài khác nhau, từ nhận biết hình ảnh, điền từ cho đến nghe hội thoại dài.</p>
+                <p class="slide-content">Thời gian làm bài là khoảng **30 phút**.</p>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Chiến lược chung</h2>
+                <p class="slide-content">Hãy nhớ những nguyên tắc sau khi làm bất kỳ phần thi nào:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>**Đọc câu hỏi và đáp án trước khi nghe:** Việc này giúp bạn biết cần tìm thông tin gì.</li>
+                    <li>**Nghe lần 1 để lấy ý chính:** Lần nghe đầu tiên giúp bạn nắm được ngữ cảnh chung và loại trừ các đáp án sai rõ ràng.</li>
+                    <li>**Nghe lần 2 để kiểm tra chi tiết:** Lần nghe thứ hai giúp bạn xác nhận đáp án và nghe các chi tiết nhỏ.</li>
+                    <li>**Chú ý bẫy từ khóa:** Thí sinh thường bị đánh lừa bởi những từ khóa xuất hiện trong cả câu hỏi và đáp án, nhưng ngữ cảnh lại khác nhau.</li>
+                </ul>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Part 1 - Multiple Choice (Images)</h2>
+                <p class="slide-content">**Đặc điểm:** Bạn sẽ nghe 7 đoạn hội thoại ngắn và chọn hình ảnh đúng (A, B, C) tương ứng với nội dung. Câu hỏi thường hỏi về địa điểm, đồ vật hoặc thời gian.</p>
+                <p class="slide-content">**Lỗi thường gặp:**
+                <ul class="list-disc list-inside slide-content">
+                    <li>Chọn đáp án có từ khóa giống hệt nhưng là thông tin bị loại bỏ.</li>
+                    <li>Không nghe hết đoạn hội thoại.</li>
+                </ul>
+                </p>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Luyện tập Part 1</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"The concert was great! The tickets were a bit expensive, but it was worth it. We wanted to sit near the front, but all the seats were already taken. So we chose the seats in the middle, which were actually better."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Where did they sit at the concert?</p>
+                    <div id="quiz-1-options" class="mb-4">
+                        <input type="radio" name="quiz1" id="q1o1" value="A" class="option-input"><label for="q1o1" class="option-label">A. At the front, which they wanted.</label>
+                        <input type="radio" name="quiz1" id="q1o2" value="B" class="option-input"><label for="q1o2" class="option-label">B. In the middle, where the seats were better.</label>
+                        <input type="radio" name="quiz1" id="q1o3" value="C" class="option-input"><label for="q1o3" class="option-label">C. At the back, because the other seats were full.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="1" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-1"></div>
+                </div>
+            </div>
+
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Giải thích</h2>
+                <p class="slide-content">**Đáp án đúng là B.**</p>
+                <p class="slide-content">Đây là một ví dụ về **bẫy từ khóa**. Đoạn hội thoại đề cập đến "front seats", nhưng sau đó lại nói rằng chúng đã "taken", và họ ngồi ở "middle".</p>
+                <p class="slide-content">Điều quan trọng là phải nghe hết đoạn hội thoại để hiểu câu chuyện hoàn chỉnh.</p>
+            </div>
+            
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Part 2 - Longer conversation</h2>
+                <p class="slide-content">**Đặc điểm:** Bạn sẽ nghe một đoạn hội thoại dài hơn giữa hai người và trả lời 5 câu hỏi trắc nghiệm (A, B, C). Câu hỏi thường hỏi về ý kiến, cảm xúc hoặc chi tiết cụ thể.</p>
+                <p class="slide-content">**Chiến lược:**
+                <ul class="list-disc list-inside slide-content">
+                    <li>Đọc tất cả 5 câu hỏi và đáp án trước khi nghe.</li>
+                    <li>Sử dụng lần nghe đầu tiên để xác định vị trí của thông tin cần tìm.</li>
+                    <li>Sử dụng lần nghe thứ hai để xác nhận câu trả lời cho từng câu hỏi.</li>
+                </ul>
+                </p>
+            </div>
+
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Luyện tập Part 2</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Woman:</p>
+                    <p>"Hi Tom. How was your new job at the bookstore?"</p>
+                    <p class="font-bold">Man:</p>
+                    <p>"It's good, but a bit tiring. I used to work as a waiter, which was much more physically demanding. Now I just stand behind a desk, so it's a lot easier. But I have to deal with a lot of people every day, which is something I'm still getting used to."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What does Tom think about his new job?</p>
+                    <div id="quiz-2-options" class="mb-4">
+                        <input type="radio" name="quiz2" id="q2o1" value="A" class="option-input"><label for="q2o1" class="option-label">A. He finds it more physically demanding than his old job.</label>
+                        <input type="radio" name="quiz2" id="q2o2" value="B" class="option-input"><label for="q2o2" class="option-label">B. He likes it, but finds it difficult to deal with many people.</label>
+                        <input type="radio" name="quiz2" id="q2o3" value="C" class="option-input"><label for="q2o3" class="option-label">C. He thinks it's a lot easier and he is completely happy.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="2" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-2"></div>
+                </div>
+            </div>
+
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 9: Giải thích</h2>
+                <p class="slide-content">**Đáp án đúng là B.**</p>
+                <p class="slide-content">Đây là một bẫy khác. Tom nói rằng công việc này "a lot easier" (dễ hơn) về mặt thể chất, nhưng sau đó lại nói về mặt tinh thần rằng anh ấy "still getting used to" (vẫn đang làm quen) với việc "deal with a lot of people". Đáp án B bao quát được cả hai khía cạnh này.</p>
+            </div>
+            
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 10: Part 3 - Fill in the blanks</h2>
+                <p class="slide-content">**Đặc điểm:** Bạn sẽ nghe một đoạn hội thoại dài và điền vào các chỗ trống của một ghi chú hoặc mẫu đơn. Bạn phải nghe các chi tiết cụ thể như tên, số, địa điểm, thời gian.</p>
+                <p class="slide-content">**Chiến lược:**
+                <ul class="list-disc list-inside slide-content">
+                    <li>Đọc kỹ ghi chú/mẫu đơn trước khi nghe.</li>
+                    <li>Dự đoán từ loại (danh từ, số, tính từ...) cần điền vào chỗ trống.</li>
+                    <li>Viết câu trả lời một cách chính xác, chú ý đến chính tả và số đếm.</li>
+                </ul>
+                </p>
+            </div>
+            
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 11: Luyện tập Part 3</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Woman:</p>
+                    <p>"I'd like to book a flight to London, please. The date is the 1st of July."</p>
+                    <p class="font-bold">Man:</p>
+                    <p>"Okay, and what's your name, please?"</p>
+                    <p class="font-bold">Woman:</p>
+                    <p>"My name is Sarah Davies. That's D-A-V-I-E-S."</p>
+                    <p class="font-bold">Man:</p>
+                    <p>"Okay, I have your flight to London on the 1st of July. And your ticket number is 789456. The flight departs at 10:30."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Tên của người phụ nữ là gì?</p>
+                    <div id="quiz-3-options" class="mb-4">
+                        <input type="radio" name="quiz3" id="q3o1" value="A" class="option-input"><label for="q3o1" class="option-label">A. Sarah Davis</label>
+                        <input type="radio" name="quiz3" id="q3o2" value="B" class="option-input"><label for="q3o2" class="option-label">B. Sarah Davies</label>
+                        <input type="radio" name="quiz3" id="q3o3" value="C" class="option-input"><label for="q3o3" class="option-label">C. Sarah Davison</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="3" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-3"></div>
+                </div>
+            </div>
+
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 12: Giải thích</h2>
+                <p class="slide-content">**Đáp án đúng là B.**</p>
+                <p class="slide-content">Ở dạng bài này, bẫy thường nằm ở **chính tả**. Mặc dù nghe giống nhau (Davis/Davies), nhưng người nói đã đánh vần rõ ràng (D-A-V-I-E-S). Việc chú ý đến từng chữ cái là rất quan trọng.</p>
+            </div>
+            
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 13: Part 4 - Longer conversation</h2>
+                <p class="slide-content">**Đặc điểm:** Bạn sẽ nghe một đoạn hội thoại dài và quyết định câu trả lời là A, B hoặc C. Part này kiểm tra khả năng nghe chi tiết và suy luận của bạn.</p>
+                <p class="slide-content">**Chiến lược:**
+                <ul class="list-disc list-inside slide-content">
+                    <li>Đọc tất cả câu hỏi và đáp án trước.</li>
+                    <li>Nghe toàn bộ đoạn hội thoại để nắm ý chính, sau đó nghe lại để tìm các chi tiết hỗ trợ.</li>
+                    <li>Đừng vội chọn đáp án ngay khi nghe thấy một từ khóa.</li>
+                </ul>
+                </p>
+            </div>
+            
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 14: Luyện tập Part 4</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"The new library is great. It has a lot of new books and computers. The staff are also very friendly and helpful. It's much better than the old library."</p>
+                    <p class="font-bold">Woman:</p>
+                    <p>"Yes, I agree. But I miss the old one. The new one is a bit too modern for my taste. I wish they had kept some of the old features, like the big wooden tables."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What is the woman's opinion of the new library?</p>
+                    <div id="quiz-4-options" class="mb-4">
+                        <input type="radio" name="quiz4" id="q4o1" value="A" class="option-input"><label for="q4o1" class="option-label">A. She thinks it's a great improvement and she loves it.</label>
+                        <input type="radio" name="quiz4" id="q4o2" value="B" class="option-input"><label for="q4o2" class="option-label">B. She likes some of its features but misses the old one.</label>
+                        <input type="radio" name="quiz4" id="q4o3" value="C" class="option-input"><label for="q4o3" class="option-label">C. She thinks the new one is worse than the old one.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="4" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-4"></div>
+                </div>
+            </div>
+
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 15: Giải thích</h2>
+                <p class="slide-content">**Đáp án đúng là B.**</p>
+                <p class="slide-content">Ở dạng bài này, bạn cần lắng nghe để hiểu quan điểm của người nói. Người phụ nữ thừa nhận thư viện mới "is great", nhưng sau đó lại thể hiện sự tiếc nuối về thư viện cũ. Đáp án B thể hiện sự cân bằng trong quan điểm của cô ấy.</p>
+            </div>
+
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 16: Luyện tập Tổng hợp 1</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"The new park in the city is very popular, isn't it?"</p>
+                    <p class="font-bold">Woman:</p>
+                    <p>"Yes, it's great! My children love the new playground, but I think it's a shame that there is nowhere to buy drinks or food. There is a small shop nearby, but it is not in the park itself."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What is the woman's opinion about the new park?</p>
+                    <div id="quiz-5-options" class="mb-4">
+                        <input type="radio" name="quiz5" id="q5o1" value="A" class="option-input"><label for="q5o1" class="option-label">A. She thinks the park is great, but it should have more food stalls.</label>
+                        <input type="radio" name="quiz5" id="q5o2" value="B" class="option-input"><label for="q5o2" class="option-label">B. She thinks the park is a bit boring for her children.</label>
+                        <input type="radio" name="quiz5" id="q5o3" value="C" class="option-input"><label for="q5o3" class="option-label">C. She thinks the park is too far from the city centre.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="5" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-5"></div>
+                </div>
+            </div>
+
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 17: Luyện tập Tổng hợp 2</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Woman:</p>
+                    <p>"Did you enjoy the concert last night?"</p>
+                    <p class="font-bold">Man:</p>
+                    <p>"Yes, it was fantastic! The band were amazing, and the atmosphere was great. I had a bit of a problem with my seat, though. I had to move twice because my view was blocked by a big speaker."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What was the main problem with the concert?</p>
+                    <div id="quiz-6-options" class="mb-4">
+                        <input type="radio" name="quiz6" id="q6o1" value="A" class="option-input"><label for="q6o1" class="option-label">A. The seats were not comfortable.</label>
+                        <input type="radio" name="quiz6" id="q6o2" value="B" class="option-input"><label for="q6o2" class="option-label">B. His view of the stage was not very good.</label>
+                        <input type="radio" name="quiz6" id="q6o3" value="C" class="option-input"><label for="q6o3" class="option-label">C. The band was not very good.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="6" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-6"></div>
+                </div>
+            </div>
+            
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 18: Luyện tập Tổng hợp 3</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"The new computer game is great. It has amazing graphics and the story is very exciting. I have been playing it for a week now, and I can't stop. I would definitely recommend it to anyone who likes computer games."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What does the man think about the new computer game?</p>
+                    <div id="quiz-7-options" class="mb-4">
+                        <input type="radio" name="quiz7" id="q7o1" value="A" class="option-input"><label for="q7o1" class="option-label">A. He thinks it is a great game and he would recommend it.</label>
+                        <input type="radio" name="quiz7" id="q7o2" value="B" class="option-input"><label for="q7o2" class="option-label">B. He thinks the graphics are not very good.</label>
+                        <input type="radio" name="quiz7" id="q7o3" value="C" class="option-input"><label for="q7o3" class="option-label">C. He thinks the story is a bit boring.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="7" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-7"></div>
+                </div>
+            </div>
+
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 19: Luyện tập Tổng hợp 4</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"I'm so happy that we are going to a concert next weekend. What time does it start?"</p>
+                    <p class="font-bold">Woman:</p>
+                    <p>"The concert starts at 8pm, Sarah. But we need to be there at 7pm to buy our tickets. So I will see you then."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What time are they meeting?</p>
+                    <div id="quiz-8-options" class="mb-4">
+                        <input type="radio" name="quiz8" id="q8o1" value="A" class="option-input"><label for="q8o1" class="option-label">A. 7:00 PM</label>
+                        <input type="radio" name="quiz8" id="q8o2" value="B" class="option-input"><label for="q8o2" class="option-label">B. 8:00 PM</label>
+                        <input type="radio" name="quiz8" id="q8o3" value="C" class="option-input"><label for="q8o3" class="option-label">C. 9:00 PM</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="8" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-8"></div>
+                </div>
+            </div>
+
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 20: Luyện tập Tổng hợp 5</h2>
+                <p class="slide-content">**Script:**</p>
+                <div class="interactive-section mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-bold">Man:</p>
+                    <p>"The new library is great. It has a lot of new books and computers. The staff are also very friendly and helpful. It's much better than the old library."</p>
+                    <p class="font-bold">Woman:</p>
+                    <p>"Yes, I agree. But I miss the old one. The new one is a bit too modern for my taste. I wish they had kept some of the old features, like the big wooden tables."</p>
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: What does the woman miss about the old library?</p>
+                    <div id="quiz-9-options" class="mb-4">
+                        <input type="radio" name="quiz9" id="q9o1" value="A" class="option-input"><label for="q9o1" class="option-label">A. The modern computers.</label>
+                        <input type="radio" name="quiz9" id="q9o2" value="B" class="option-input"><label for="q9o2" class="option-label">B. The friendly staff.</label>
+                        <input type="radio" name="quiz9" id="q9o3" value="C" class="option-input"><label for="q9o3" class="option-label">C. The big wooden tables.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="9" data-answer="C">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-9"></div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành 20 câu hỏi luyện tập Listening.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Luyện tập lại</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Slide Trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 20</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Slide Tiếp Theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length - 1;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides) {
+                nextButton.classList.remove('hidden');
+            } else {
+                nextButton.classList.add('hidden');
+            }
+
+            if (index < totalLessonSlides) {
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides}`;
+            } else {
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('.interactive-section input').forEach(input => {
+                input.disabled = false;
+                input.checked = false;
+            });
+            document.querySelectorAll('.feedback-message').forEach(feedback => {
+                feedback.classList.add('hidden');
+                feedback.textContent = '';
+                feedback.classList.remove('feedback-correct', 'feedback-incorrect');
+            });
+            document.querySelectorAll('.quiz-check-button').forEach(button => {
+                button.disabled = true;
+                button.classList.remove('hidden');
+            });
+        });
+
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const correctAnswer = e.target.dataset.answer;
+                const feedbackDiv = document.getElementById(`feedback-${quizId}`);
+                const selectedOption = document.querySelector(`input[name="quiz${quizId}"]:checked`);
+                
+                feedbackDiv.classList.remove('hidden', 'feedback-correct', 'feedback-incorrect');
+                
+                if (selectedOption && selectedOption.value === correctAnswer) {
+                    feedbackDiv.classList.add('feedback-correct');
+                    feedbackDiv.textContent = 'Chính xác! 🎉';
+                    
+                    e.target.disabled = true;
+                    setTimeout(() => {
+                        currentSlideIndex++;
+                        showSlide(currentSlideIndex);
+                    }, 1500);
+                } else {
+                    feedbackDiv.classList.add('feedback-incorrect');
+                    feedbackDiv.textContent = 'Chưa đúng, hãy thử lại!';
+                }
+            });
+        });
+
+        document.querySelectorAll('.interactive-section input[type="radio"]').forEach(input => {
+            input.addEventListener('change', (e) => {
+                const quizId = e.target.name.replace('quiz', '');
+                const checkButton = document.querySelector(`.quiz-check-button[data-quiz-id="${quizId}"]`);
+                if (checkButton) {
+                    checkButton.disabled = false;
+                }
+            });
+        });
+
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.disabled = true;
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
